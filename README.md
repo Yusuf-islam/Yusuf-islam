@@ -2,7 +2,7 @@
 
 **Kıdemli Yazılım Geliştirme Uzmanı | .NET · C# · ASP.NET Core**
 
-5 yıllık deneyimle kurumsal web uygulamaları ve dağıtık sistemler geliştiriyorum. Softtech'te (Türkiye İş Bankası, 2021–2026) büyük ölçekli finans sistemlerinin analiz, tasarım ve geliştirme süreçlerinde yer aldım. Clean Code, SOLID ve güvenli yazılım geliştirme ilkelerine önem veriyorum.
+Kurumsal web uygulamaları ve dağıtık sistemler geliştiriyorum. Büyük ölçekli finans sistemlerinin analiz, tasarım ve geliştirme süreçlerinde yer aldım. Clean Code, SOLID ve güvenli yazılım geliştirme ilkelerine önem veriyorum.
 
 ## 🛠️ Teknolojiler
 
