@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:00B4D8&height=200&section=header&text=Yusuf%20%C4%B0slam%20%C3%96nemli&fontSize=46&fontColor=ffffff&fontAlignY=35" width="100%" alt="Yusuf İslam Önemli" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7C5CFF&center=true&vCenter=true&width=600&lines=K%C4%B1demli+Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftirme+Uzman%C4%B1;.NET+%7C+C%23+%7C+ASP.NET+Core;Da%C4%9F%C4%B1t%C4%B1k+Sistemler+ve+Mikroservisler" alt="Kıdemli Yazılım Geliştirme Uzmanı" />
+<img src="terminal.svg" width="700" alt="Yusuf İslam Önemli, Kıdemli Yazılım Geliştirme Uzmanı (.NET, C#)" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yusufislamonemli/)
 
@@ -50,8 +48,6 @@ Bilgisayar Mühendisliği (Lisans), Erciyes Üniversitesi, 2019–2023
 
 <br>
 
-Senior Software Developer (.NET / C# / ASP.NET Core) with 5 years of experience building enterprise web applications and distributed systems, including large-scale financial systems at Softtech (Türkiye İş Bankası). Experienced with microservices, Kafka, Oracle / PL/SQL, Docker, Kubernetes and AI-assisted development.
+Senior Software Developer (.NET / C# / ASP.NET Core) with building enterprise web applications and distributed systems, including large-scale financial systems. Experienced with microservices, Kafka, Oracle / PL/SQL, Docker, Kubernetes and AI-assisted development.
 
 </details>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:00B4D8&height=100&section=footer" width="100%" alt="" />
